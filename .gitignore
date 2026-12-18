@@ -1,0 +1,14 @@
+# secrets
+.env
+
+# GCS client material (private to the GCS-SEO repo); kept locally for reference only
+reference/seo/gcs-blog-skill-SKILL.md
+
+# empty placeholder file
+Web
+
+# OS / editor
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
